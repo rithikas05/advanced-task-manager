@@ -1,0 +1,155 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 30px;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* INPUT SECTION */
+.task-input,
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-input input,
+.filters input,
+.task-input select,
+.filters select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #6a5acd;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5548c8;
+}
+
+.delete-btn {
+  background: #ff4d4d;
+}
+
+.delete-btn:hover {
+  background: #e60000;
+}
+
+/* TASK CARDS */
+.task-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  border-left: 5px solid #6a5acd;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+}
+
+
+.task-card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.10);
+}
+
+.task-card.done {
+  opacity: 0.55;
+  text-decoration: line-through;
+}
+
+/* TASK INFO */
+.task-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.task-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.task-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.actions button:hover {
+  opacity: 0.8;
+}
+
+/* DONE / UNDO BUTTON */
+.actions button:first-child {
+  background: #6a5acd;
+  color: white;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: #ff4d4d;
+  color: white;
+}
+
+.badge {
+  width: 80px;            /* FIXED WIDTH */
+  padding: 6px 0;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  display: inline-block;
+  
+}
+
+.badge.work {
+  background: #2979ff;
+}
+
+.badge.study {
+  background: #ffa726;
+}
+
+.badge.personal {
+  background: #43a047;
+}
